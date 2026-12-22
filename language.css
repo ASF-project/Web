@@ -1,0 +1,38 @@
+body, input:placeholder-shown {
+  font-family: "Inter", "Tajawal", "Segoe UI", Tahoma, sans-serif;
+}
+html[lang="ar"] body { font-weight: 500; }
+html[lang="ar"] :is(.features li, .btn) { font-size: 16px; }
+html[lang="ar"] :is(.steps, .platforms, label, .msg) { font-size: 15px; }
+html[lang="ar"] input:placeholder-shown { direction: rtl; }
+input:not(:placeholder-shown) { direction: ltr; text-align: left; }
+
+.language:not([hidden]) {
+  display: inline-flex;
+  justify-self: end;
+  padding: 3px;
+  border: 1px solid #ffffff42;
+  background: #ffffff0d;
+  border-radius: 9px;
+}
+nav .wrap { justify-content: space-between; gap: 8px; }
+.language button {
+  font: 600 13px/1.4 "Inter", system-ui, sans-serif;
+  color: #fff;
+  background: transparent;
+  min-height: 34px;
+  padding: 4px 12px;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.language [lang="ar"] { font: 700 15px/1.4 "Tajawal", "Segoe UI", Tahoma, sans-serif; }
+.language button:hover { background: #ffffff1a; }
+.language [aria-pressed="true"] { background: var(--teal-soft); color: var(--navy); }
+.language button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 380px) {
+  .language button { padding-inline: 9px; }
+  html[lang="ar"] .plans .btn { gap: 6px; font-size: 15px; padding-inline: 9px; }
+  nav .wrap { padding-inline: 16px; }
+  input:placeholder-shown { font-size: 13px; }
+}
